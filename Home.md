@@ -7,5 +7,5 @@ Branch's modification will change the online website, mapper relationship listed
 | Branch | Website |
 | :---: | :---: |
 | release | [pasteme.cn](https://pasteme.cn) |
-| master | [master.pasteme.lucien.ink](http://master.pasteme.lucien.ink) |
+| master | [pre.pasteme.lucien.ink](http://pre.pasteme.lucien.ink) |
 | dev | [dev.pasteme.lucien.ink](http://dev.pasteme.lucien.ink) |
